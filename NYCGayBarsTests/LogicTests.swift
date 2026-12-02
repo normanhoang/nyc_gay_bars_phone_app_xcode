@@ -6,7 +6,8 @@ final class AppDataTests: XCTestCase {
         let archivedIds: Set<String> = ["bar-nine", "adonis-lounge", "rawhide",
             "so-sos-neighborhood-piano-bar", "hk-hall", "the-fleur-room",
             "alibi-lounge", "love-thy-neighbor", "the-highwater",
-            "the-rosemont", "vv-bar-kitchen", "pink-metal", "no-bar"]
+            "the-rosemont", "vv-bar-kitchen", "pink-metal", "no-bar",
+            "upstairs-cocktail-bar"]
 
         for id in archivedIds {
             XCTAssertEqual(AppData.bar(id: id)?.isArchived, true)
@@ -40,6 +41,7 @@ final class AppDataTests: XCTestCase {
             "purgatory": ("Purgatory", "Bushwick", "675 Central Ave, Brooklyn"),
             "ligaw": ("Ligaw", "Lower East Side", "87 Ludlow St, New York"),
             "the-woods": ("The Woods", "Williamsburg", "48 S 4th St, Brooklyn"),
+            "boxers-hk": ("Boxers HK", "Hell's Kitchen", "735 9th Ave, New York"),
         ]
 
         for (id, value) in expected {

@@ -150,7 +150,7 @@
       "dance",
       "lounge"
     ],
-    "instagram": "ritznewyork"
+    "instagram": "cometotheritz"
   },
   {
     "id": "nowhere-bar",
@@ -642,7 +642,8 @@
       "cocktails",
       "latin"
     ],
-    "instagram": "upstairscocktailbar"
+    "instagram": "upstairscocktailbar",
+    "archived": true
   },
   {
     "id": "red-eye-ny",
@@ -1334,5 +1335,19 @@
       "dance"
     ],
     "instagram": "thewoodsbrooklyn"
+  },
+  {
+    "id": "boxers-hk",
+    "name": "Boxers HK",
+    "neighborhood": "Hell's Kitchen",
+    "address": "735 9th Ave, New York",
+    "latitude": 40.763421,
+    "longitude": -73.989391,
+    "tags": [
+      "sports",
+      "drag"
+    ],
+    "instagram": "boxersnyc",
+    "website": "https://boxersnyc.com/hk/"
   }
 ]
