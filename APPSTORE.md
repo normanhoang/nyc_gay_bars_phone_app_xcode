@@ -16,11 +16,11 @@ Everything to paste into App Store Connect. Character counts shown against Apple
 | Secondary Category | Travel (optional) | — |
 | Primary Language | English (U.S.) | — |
 
-## Version — 1.4.0
+## Version — 1.4.1
 
 | Field | Value |
 |---|---|
-| Version String | `1.4.0` · Build `25` |
+| Version String | `1.4.1` · Build `26` |
 | Copyright | 2026 Norman Hoang |
 
 **Promotional Text** (170 max, 152):
@@ -28,6 +28,19 @@ Everything to paste into App Store Connect. Character counts shown against Apple
 > Your pocket map to every gay bar in NYC. Check in, log the night, earn badges, and watch your nightlife stats come alive — 100% private, all on your device.
 
 ## What's New in This Version (4000 max)
+
+**1.4.1** — update notes (1.4.0 shipped).
+
+```
+Fresh roster update.
+
+• New bar: Boxers Hell's Kitchen (735 9th Ave)
+• Retired a bar that has closed
+• Updated Instagram links
+• Minor fixes and polish
+```
+
+### Previous: 1.4.0
 
 **1.4.0** — update notes (1.3.1 shipped).
 
